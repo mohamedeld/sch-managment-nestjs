@@ -8,6 +8,8 @@ import { SecurityModule } from './common/security/security.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { PrismaModule } from './db/prisma.module';
 import { UsersModule } from './modules/users/users.module';
+import { ClassroomsModule } from './modules/classrooms/classrooms.module';
+import { AcademicsModule } from './modules/academics/academics.module';
 
 @Module({
   imports: [
@@ -20,6 +22,8 @@ import { UsersModule } from './modules/users/users.module';
     SecurityModule,
     AuthModule,
     UsersModule,
+    ClassroomsModule,
+    AcademicsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
